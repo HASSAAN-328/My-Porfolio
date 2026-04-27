@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Muhammad Hassaan — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav>
+    <div class="nav-logo">MH<span>.</span></div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="hero-inner">
+      <div class="hero-badge">Available for internships</div>
+      <h1 class="hero-name">
+        <div>Muhammad</div>
+        <div class="line-2"><span class="accent-word">Hassaan</span></div>
+      </h1>
+      <p class="hero-sub">
+        <span id="typed"></span><span class="typewriter"> </span>
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects →</a>
+        <a href="mailto:hassaanrajpoot082@gmail.com" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-label">01 — About Me</div>
+    <h2 class="section-title reveal">Turning ideas into<br>digital reality.</h2>
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p>Hey! I'm <strong>Muhammad Hassaan</strong>, a passionate software engineering student currently in my <strong>4th semester of BS Software Engineering</strong>.</p>
+        <p>I love building things for the web — from sleek frontends to logical backends. My journey started with C++ and has grown into a full spectrum of modern web technologies.</p>
+        <p>When I'm not coding, I'm exploring new frameworks, working on personal projects, and constantly leveling up my craft.</p>
+        <a href="mailto:hassaanrajpoot082@gmail.com" class="btn btn-primary" style="margin-top:1rem;">Let's collaborate →</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card"><div class="stat-num">4th</div><div class="stat-label">Semester BSSE</div></div>
+        <div class="stat-card"><div class="stat-num">6+</div><div class="stat-label">Technologies</div></div>
+        <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">Projects Built</div></div>
+        <div class="stat-card"><div class="stat-num">∞</div><div class="stat-label">Lines to Write</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-label">02 — Skills</div>
+    <h2 class="section-title reveal">My tech stack.</h2>
+    <div class="skills-grid reveal">
+      <div class="skill-chip"><div class="skill-icon">⚡</div><div class="skill-name">C++</div><div class="skill-level">Proficient</div></div>
+      <div class="skill-chip"><div class="skill-icon">🔷</div><div class="skill-name">C#</div><div class="skill-level">Proficient</div></div>
+      <div class="skill-chip"><div class="skill-icon">🌐</div><div class="skill-name">HTML</div><div class="skill-level">Advanced</div></div>
+      <div class="skill-chip"><div class="skill-icon">🎨</div><div class="skill-name">CSS</div><div class="skill-level">Advanced</div></div>
+      <div class="skill-chip"><div class="skill-icon">🟡</div><div class="skill-name">JavaScript</div><div class="skill-level">Intermediate</div></div>
+      <div class="skill-chip"><div class="skill-icon">⚛️</div><div class="skill-name">React JS</div><div class="skill-level">Intermediate</div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-label">03 — Projects</div>
+    <h2 class="section-title reveal">Things I've built.</h2>
+    <div id="projects-root"></div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="section-label" style="justify-content:center;">04 — Contact</div>
+      <h2 class="section-title reveal">Let's work<br>together.</h2>
+      <p class="contact-desc reveal">Got an idea or just want to say hi? My inbox is always open!</p>
+      <div class="reveal">
+        <a href="mailto:hassaanrajpoot082@gmail.com" class="contact-email">hassaanrajpoot082@gmail.com</a>
+      </div>
+      <div class="reveal" style="margin-top:2rem;">
+        <a href="mailto:hassaanrajpoot082@gmail.com" class="btn btn-primary">Say Hello →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>© 2026 <span>Muhammad Hassaan</span></div>
+    <div>Built with HTML · CSS · JS · React</div>
+  </footer>
+
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="script.js"></script>
+  <script type="text/babel" src="ProjectsComponent.jsx"></script>
+
+</body>
+</html>
